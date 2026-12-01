@@ -1,5 +1,5 @@
 # Does political stability raise inflation?
-##ECON 3916 midterm project, Juan Diego Guerrero. Political stability and inflation in 18 countries, 1996–2024.
+## ECON 3916 midterm project, Juan Diego Guerrero. Political stability and inflation in 18 countries, 1996–2024.
 
 Across 18 countries from 1996 to 2024, how much higher is annual inflation, in percentage points, associated with a one-point drop in political stability (WGI estimate, −2.5 to +2.5), holding GDP per capita, commodity dependence, country and year constant?
 
