@@ -1,4 +1,4 @@
-## Does political stability raise inflation?
+# Does political stability raise inflation?
 
 ECON 3916 midterm project, Juan Diego Guerrero. Political stability and inflation in 18 countries, 1996–2024.
 
